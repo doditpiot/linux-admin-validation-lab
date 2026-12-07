@@ -1,0 +1,15 @@
+# /etc/systemd/system/mon-api.service (template — adapt paths & User for your lab VM)
+[Unit]
+Description=Validation Bench Local HTTP Health API
+After=network.target
+
+[Service]
+Type=simple
+User=dodi
+WorkingDirectory=/home/dodi/linux-admin-validation-lab
+ExecStart=/home/dodi/linux-admin-validation-lab/.venv/bin/python scripts/mock_health_api.py --host 127.0.0.1 --port 8080
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

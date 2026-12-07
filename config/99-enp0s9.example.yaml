@@ -1,0 +1,11 @@
+# /etc/netplan/99-enp0s9.yaml (anonymized lab example)
+# Set permissions before applying: sudo chmod 600 /etc/netplan/99-enp0s9.yaml
+# Validate safely: sudo netplan generate && sudo netplan try
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp0s9:
+      dhcp4: true
+      dhcp4-overrides:
+        route-metric: 300
