@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+*.bak
+*.key
+*.pem
+id_ed25519*
+id_rsa*
+.env
+parametres.local.json
+.DS_Store
+Thumbs.db
